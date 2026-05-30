@@ -1,6 +1,0 @@
-x .env
-__pycache__/
-*.pyc
-chrome_profile/
-.venv/
-venv/
